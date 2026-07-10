@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emergency Kiev RP — Законодавство</title>
+    <title>Emergency Kiev — Законодательство</title>
     <style>
         :root {
             --bg-main: #0c0f17;
@@ -56,7 +56,7 @@
         }
 
         .logo-area h1 {
-            font-size: 20px;
+            font-size: 22px;
             text-transform: uppercase;
             letter-spacing: 1px;
             background: linear-gradient(180deg, #fff 40%, var(--accent-gold) 100%);
@@ -66,18 +66,20 @@
 
         .logo-area span {
             font-size: 11px;
-            color: var(--accent-blue);
+            color: #3b82f6;
             font-weight: bold;
             letter-spacing: 2px;
             text-transform: uppercase;
+            display: block;
+            margin-top: 4px;
         }
 
         .nav-container h3 {
-            font-size: 13px;
+            font-size: 12px;
             color: var(--text-muted);
             text-transform: uppercase;
             letter-spacing: 1px;
-            margin: 15px 10px 8px 10px;
+            margin: 20px 10px 8px 10px;
         }
 
         .nav-links {
@@ -114,7 +116,7 @@
         }
 
         .header-banner {
-            background: linear-gradient(135deg, rgba(0,87,183,0.15) 0%, rgba(255,215,0,0.05) 100%);
+            background: linear-gradient(135deg, rgba(0,87,183,0.1) 0%, rgba(255,215,0,0.03) 100%);
             border: 1px solid var(--border-color);
             padding: 35px;
             border-radius: 12px;
@@ -160,7 +162,7 @@
             gap: 12px;
         }
 
-        /* Законы */
+        /* Список законов */
         .laws-list {
             display: flex;
             flex-direction: column;
@@ -195,7 +197,7 @@
             flex-grow: 1;
         }
 
-        /* Маркеры Запрещено / Разрешено / Обязан */
+        /* Маркеры */
         .law-item.prohibited { border-left: 4px solid var(--prohibited-red); }
         .law-item.allowed { border-left: 4px solid var(--allowed-green); }
         .law-item.required { border-left: 4px solid var(--accent-blue); }
@@ -207,25 +209,36 @@
             padding: 3px 8px;
             border-radius: 4px;
             letter-spacing: 0.5px;
+            white-space: nowrap;
         }
         .prohibited .law-tag { background-color: rgba(239, 68, 68, 0.15); color: var(--prohibited-red); }
         .allowed .law-tag { background-color: rgba(16, 185, 129, 0.15); color: var(--allowed-green); }
-        .required .law-tag { background-color: rgba(0, 87, 183, 0.2); color: #60a5fa; }
+        .required .law-tag { background-color: rgba(0, 87, 183, 0.2); color: #3b82f6; }
 
-        @media (max-width: 1000px) {
+        /* Мобильная адаптивность */
+        @media (max-width: 1024px) {
             body { flex-direction: column; }
-            .sidebar { width: 100%; position: relative; height: auto; }
+            .sidebar { 
+                width: 100%; 
+                position: relative; 
+                height: auto; 
+                border-right: none;
+                border-bottom: 2px solid var(--border-color);
+                padding: 20px;
+            }
             .content { margin-left: 0; padding: 20px; }
+            .law-item { flex-wrap: wrap; gap: 10px; }
+            .law-tag { order: -1; margin-left: auto; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Навигация -->
+    <!-- Навигация (Стиль и названия как на скрине) -->
     <div class="sidebar">
         <div class="logo-area">
             <h1>Emergency Kiev</h1>
-            <span>Законодавча База</span>
+            <span>Законодавча база</span>
         </div>
         
         <div class="nav-container">
@@ -249,257 +262,257 @@
         </div>
     </div>
 
-    <!-- Основной текст -->
+    <!-- Контент (Текст законов на русском) -->
     <div class="content">
         <div class="header-banner">
-            <h2>Звід Законів Держави</h2>
-            <p>Офіційний нормативно-правовий акт, що регулює правовідносини на території Emergency Kiev RP. Обов'язковий до виконання всіма особами.</p>
+            <h2>Свод Законов Государства</h2>
+            <p>Официальный нормативно-правовой акт, регулирующий правоотношения на территории проекта. Обязателен к исполнению всеми лицами.</p>
         </div>
 
         <!-- Раздел 1 -->
         <section id="sec1">
             <h2>1. Загальні положення</h2>
             <div class="laws-list">
-                <div class="law-item prohibited"><span class="law-id">1.1.</span><span class="law-text">Запрещается нарушать законы государства.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.2.</span><span class="law-text">Разрешается пользоваться всеми правами, предусмотренными законом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.3.</span><span class="law-text">Запрещается препятствовать работе государственных органов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.4.</span><span class="law-text">Разрешается обращаться в государственные органы с заявлениями и жалобами.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.5.</span><span class="law-text">Запрещается использовать закон для причинения вреда другим лицам.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.6.</span><span class="law-text">Разрешается защищать свои законные права.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.7.</span><span class="law-text">Запрещается дискриминация по любым признакам.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.8.</span><span class="law-text">Разрешается свободно выражать своё мнение в рамках закона.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.9.</span><span class="law-text">Запрещается подделывать официальные документы.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.10.</span><span class="law-text">Разрешается получать информацию, не ограниченную законом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.11.</span><span class="law-text">Запрещается злоупотреблять своими правами.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.12.</span><span class="law-text">Разрешается пользоваться государственной защитой.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.13.</span><span class="law-text">Запрещается самосуд.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.14.</span><span class="law-text">Разрешается требовать соблюдения закона.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.15.</span><span class="law-text">Запрещается скрывать преступления.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">1.16.</span><span class="law-text">Разрешается обжаловать решения государственных органов.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">1.17.</span><span class="law-text">Запрещается уклоняться от исполнения законных обязанностей.</span><span class="law-tag">Заборонено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.1.</span><span class="law-text">Запрещается нарушать законы государства.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.2.</span><span class="law-text">Разрешается пользоваться всеми правами, предусмотренными законом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.3.</span><span class="law-text">Запрещается препятствовать работе государственных органов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.4.</span><span class="law-text">Разрешается обращаться в государственные органы с заявлениями и жалобами.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.5.</span><span class="law-text">Запрещается использовать закон для причинения вреда другим лицам.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.6.</span><span class="law-text">Разрешается защищать свои законные права.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.7.</span><span class="law-text">Запрещается дискриминация по любым признакам.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.8.</span><span class="law-text">Разрешается свободно выражать своё мнение в рамках закона.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.9.</span><span class="law-text">Запрещается подделывать официальные документы.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.10.</span><span class="law-text">Разрешается получать информацию, не ограниченную законом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.11.</span><span class="law-text">Запрещается злоупотреблять своими правами.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.12.</span><span class="law-text">Разрешается пользоваться государственной защитой.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.13.</span><span class="law-text">Запрещается самосуд.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.14.</span><span class="law-text">Разрешается требовать соблюдения закона.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.15.</span><span class="law-text">Запрещается скрывать преступления.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">1.16.</span><span class="law-text">Разрешается обжаловать решения государственных органов.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">1.17.</span><span class="law-text">Запрещается уклоняться от исполнения законных обязанностей.</span><span class="law-tag">Запрещено</span></div>
             </div>
         </section>
 
         <!-- Раздел 2 -->
         <section id="sec2">
-            <h2>2. Права и свободы граждан</h2>
+            <h2>2. Права та свободи</h2>
             <div class="laws-list">
-                <div class="law-item allowed"><span class="law-id">2.1.</span><span class="law-text">Разрешается свободно выражать своё мнение в рамках закона.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.2.</span><span class="law-text">Разрешается получать образование.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.3.</span><span class="law-text">Разрешается пользоваться медицинской помощью.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.4.</span><span class="law-text">Разрешается свободно выбирать место работы.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.5.</span><span class="law-text">Разрешается владеть личным имуществом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.6.</span><span class="law-text">Разрешается обращаться в суд для защиты своих прав.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.7.</span><span class="law-text">Разрешается свободно передвигаться по территории государства, если это не ограничено законом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.8.</span><span class="law-text">Разрешается создавать общественные объединения в соответствии с законом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.9.</span><span class="law-text">Разрешается участвовать в выборах при наличии такого права.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.10.</span><span class="law-text">Разрешается получать государственные услуги на равных условиях.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.11.</span><span class="law-text">Запрещается ограничивать права других граждан без законных оснований.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.12.</span><span class="law-text">Запрещается дискриминировать людей по любым признакам.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.13.</span><span class="law-text">Запрещается незаконно лишать человека свободы.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.14.</span><span class="law-text">Запрещается вмешиваться в частную жизнь другого человека без законных оснований.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.15.</span><span class="law-text">Запрещается незаконно изымать имущество граждан.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.16.</span><span class="law-text">Запрещается препятствовать реализации законных прав и свобод граждан.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">2.17.</span><span class="law-text">Запрещается распространять заведомо ложные сведения о другом человеку.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.18.</span><span class="law-text">Разрешается обжаловать действия должностных лиц.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">2.19.</span><span class="law-text">Разрешается пользоваться всеми правами, если это не нарушает закон.</span><span class="law-tag">Дозволено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.1.</span><span class="law-text">Разрешается свободно выражать своё мнение в рамках закона.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.2.</span><span class="law-text">Разрешается получать образование.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.3.</span><span class="law-text">Разрешается пользоваться медицинской помощью.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.4.</span><span class="law-text">Разрешается свободно выбирать место работы.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.5.</span><span class="law-text">Разрешается владеть личным имуществом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.6.</span><span class="law-text">Разрешается обращаться в суд для защиты своих прав.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.7.</span><span class="law-text">Разрешается свободно передвигать по территории государства, если это не ограничено законом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.8.</span><span class="law-text">Разрешается создавать общественные объединения в соответствии с законом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.9.</span><span class="law-text">Разрешается участвовать в выборах при наличии такого права.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.10.</span><span class="law-text">Разрешается получать государственные услуги на равных условиях.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.11.</span><span class="law-text">Запрещается ограничивать права других граждан без законных оснований.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.12.</span><span class="law-text">Запрещается дискриминировать людей по любым признакам.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.13.</span><span class="law-text">Запрещается незаконно лишать человека свободы.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.14.</span><span class="law-text">Запрещается вмешиваться в частную жизнь другого человека без законных оснований.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.15.</span><span class="law-text">Запрещается незаконно изымать имущество граждан.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.16.</span><span class="law-text">Запрещается препятствовать реализации законных прав и свобод граждан.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">2.17.</span><span class="law-text">Запрещается распространять заведомо ложные сведения о другом человеку.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.18.</span><span class="law-text">Разрешается обжаловать действия должностных лиц.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">2.19.</span><span class="law-text">Разрешается пользоваться всеми правами, если это не нарушает закон.</span><span class="law-tag">Разрешено</span></div>
             </div>
         </section>
 
         <!-- Раздел 3 -->
         <section id="sec3">
-            <h2>3. Обязанности граждан</h2>
+            <h2>3. Обов'язки громадян</h2>
             <div class="laws-list">
-                <div class="law-item required"><span class="law-id">3.1.</span><span class="law-text">Гражданин обязан соблюдать законы государства.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">3.2.</span><span class="law-text">Гражданин обязан уважать права других лиц.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">3.3.</span><span class="law-text">Гражданин обязан выполнять законные требования государственных органов.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.4.</span><span class="law-text">Запрещается уклоняться от исполнения обязанностей.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.5.</span><span class="law-text">Гражданин обязан бережно относиться к государственному имуществу.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.6.</span><span class="law-text">Запрещается уничтожать или повреждать чужое имущество.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.7.</span><span class="law-text">Гражданин обязан соблюдать общественный порядок.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.8.</span><span class="law-text">Запрещается нарушать общественный порядок.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.9.</span><span class="law-text">Гражданин обязан предоставлять достоверные сведения государственным органам, если этого требует закон.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.10.</span><span class="law-text">Запрещается использовать поддельные документы.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.11.</span><span class="law-text">Гражданин обязан выполнять решения суда.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.12.</span><span class="law-text">Запрещается препятствовать исполнению обязанностей должностными лицами.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.13.</span><span class="law-text">Гражданин обязан соблюдать правила безопасности.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.14.</span><span class="law-text">Запрещается создавать угрозу жизни и здоровью других людей.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.15.</span><span class="law-text">Гражданин обязан уважать государственные символы.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">3.16.</span><span class="law-text">Запрещается уклоняться от ответственности за правонарушения.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">3.17.</span><span class="law-text">Гражданин обязан содействовать правоохранительным органам в случаях, предусмотренных законом.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item required"><span class="law-id">3.1.</span><span class="law-text">Гражданин обязан соблюдать законы государства.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item required"><span class="law-id">3.2.</span><span class="law-text">Гражданин обязан уважать права других лиц.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item required"><span class="law-id">3.3.</span><span class="law-text">Гражданин обязан выполнять законные требования государственных органов.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.4.</span><span class="law-text">Запрещается уклоняться от исполнения обязанностей.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.5.</span><span class="law-text">Гражданин обязан бережно относиться к государственному имуществу.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.6.</span><span class="law-text">Запрещается уничтожать или повреждать чужое имущество.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.7.</span><span class="law-text">Гражданин обязан соблюдать общественный порядок.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.8.</span><span class="law-text">Запрещается нарушать общественный порядок.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.9.</span><span class="law-text">Гражданин обязан предоставлять достоверные сведения государственным органам, если этого требует закон.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.10.</span><span class="law-text">Запрещается использовать поддельные документы.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.11.</span><span class="law-text">Гражданин обязан выполнять решения суда.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.12.</span><span class="law-text">Запрещается препятствовать исполнению обязанностей должностными лицами.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.13.</span><span class="law-text">Гражданин обязан соблюдать правила безопасности.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.14.</span><span class="law-text">Запрещается создавать угрозу жизни и здоровью других людей.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.15.</span><span class="law-text">Гражданин обязан уважать государственные символы.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">3.16.</span><span class="law-text">Запрещается уклоняться от ответственности за правонарушения.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">3.17.</span><span class="law-text">Гражданин обязан содействовать правоохранительным органам в случаях, предусмотренных законом.</span><span class="law-tag">Обязан</span></div>
             </div>
         </section>
 
         <!-- Раздел 4 -->
         <section id="sec4">
-            <h2>4. Органы государственной власти и их полномочия</h2>
+            <h2>4. Органи влади</h2>
             <div class="laws-list">
-                <div class="law-item required"><span class="law-id">4.1.</span><span class="law-text">Государственные органы обязаны действовать только в пределах своих полномочий.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">4.2.</span><span class="law-text">Государственные органы обязаны соблюдать законы государства.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.3.</span><span class="law-text">Должностным лицам запрещается превышать служебные полномочия.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.4.</span><span class="law-text">Запрещается использовать служебное положение в личных целях.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">4.5.</span><span class="law-text">Государственные органы обязаны рассматривать обращения граждан в установленный срок.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.6.</span><span class="law-text">Запрещается требовать от граждан исполнения незаконных требований.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">4.7.</span><span class="law-text">Государственные органы обязаны обеспечивать защиту прав и свобод граждан.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">4.8.</span><span class="law-text">Должностные лица обязаны соблюдать служебную этику.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.9.</span><span class="law-text">Запрещается разглашать сведения с ограниченным доступом без законных оснований.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">4.10.</span><span class="law-text">Государственные органы обязаны предоставлять государственные услуги в соответствии с законом.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.11.</span><span class="law-text">Запрещается принимать решения в целях личной выгоды.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">4.12.</span><span class="law-text">Государственные органы обязаны исполнять решения суда.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.13.</span><span class="law-text">Запрещается принимать незаконные нормативные акты.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">4.14.</span><span class="law-text">Государственные органы обязаны обеспечивать безопасность граждан.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">4.15.</span><span class="law-text">Запрещается злоупотреблять государственными полномочиями.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">4.16.</span><span class="law-text">Должностные лица несут ответственность за нарушение закона.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">4.17.</span><span class="law-text">Полномочия государственных органов определяются исключительно законом.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item required"><span class="law-id">4.1.</span><span class="law-text">Государственные органы обязаны действовать только в пределах своих полномочий.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">4.2.</span><span class="law-text">Государственные органы обязаны соблюдать законы государства.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.3.</span><span class="law-text">Должностным лицам запрещается превышать служебные полномочия.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.4.</span><span class="law-text">Запрещается использовать служебное положение в личных целях.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">4.5.</span><span class="law-text">Государственные органы обязаны рассматривать обращения граждан в установленный срок.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.6.</span><span class="law-text">Запрещается требовать от граждан исполнения незаконных требований.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">4.7.</span><span class="law-text">Государственные органы обязаны обеспечивать защиту прав и свобод граждан.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">4.8.</span><span class="law-text">Должностные лица обязаны соблюдать служебную этику.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.9.</span><span class="law-text">Запрещается разглашать сведения с ограниченным доступом без законных оснований.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">4.10.</span><span class="law-text">Государственные органы обязаны предоставлять государственные услуги в соответствии с законом.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.11.</span><span class="law-text">Запрещается принимать решения в целях личной выгоды.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">4.12.</span><span class="law-text">Государственные органы обязаны исполнять решения суда.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.13.</span><span class="law-text">Запрещается принимать незаконные нормативные акты.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">4.14.</span><span class="law-text">Государственные органы обязаны обеспечивать безопасность граждан.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">4.15.</span><span class="law-text">Запрещается злоупотреблять государственными полномочиями.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">4.16.</span><span class="law-text">Должностные лица несут ответственность за нарушение закона.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">4.17.</span><span class="law-text">Полномочия государственных органов определяются исключительно законом.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
 
         <!-- Раздел 5 -->
         <section id="sec5">
-            <h2>5. Экономика, налоги и государственные финансы</h2>
+            <h2>5. Економіка та фінанси</h2>
             <div class="laws-list">
-                <div class="law-item required"><span class="law-id">5.1.</span><span class="law-text">Граждане обязаны уплачивать налоги в случаях, установленных законом.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.2.</span><span class="law-text">Запрещается уклоняться от уплаты налогов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.3.</span><span class="law-text">Запрещается заниматься мошенничеством.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">5.4.</span><span class="law-text">Разрешается заниматься предпринимательской деятельностью в соответствии с законом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.5.</span><span class="law-text">Запрещается подделывать денежные знаки.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">5.6.</span><span class="law-text">Разрешается владеть, пользоваться и распоряжаться своим имуществом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.7.</span><span class="law-text">Запрещается незаконное присвоение чужого имущества.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.8.</span><span class="law-text">Запрещается давать и получать взятки.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">5.9.</span><span class="law-text">Государство обязано защищать частную собственность.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.10.</span><span class="law-text">Запрещается финансировать незаконную деятельность.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">5.11.</span><span class="law-text">Разрешается открывать предприятия в установленном законом порядке.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.12.</span><span class="law-text">Запрещается уклоняться от обязательных платежей.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">5.13.</span><span class="law-text">Государственные средства должны использоваться по назначению.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.14.</span><span class="law-text">Запрещается растрата бюджетных средств.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">5.15.</span><span class="law-text">Разрешается осуществлять законную торговую деятельность.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">5.16.</span><span class="law-text">Запрещается незаконное повышение цен путём сговора.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">5.17.</span><span class="law-text">Экономическая деятельность должна осуществляться в рамках закона.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item required"><span class="law-id">5.1.</span><span class="law-text">Граждане обязаны уплачивать налоги в случаях, установленных законом.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.2.</span><span class="law-text">Запрещается уклоняться от уплаты налогов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.3.</span><span class="law-text">Запрещается заниматься мошенничеством.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">5.4.</span><span class="law-text">Разрешается заниматься предпринимательской деятельностью в соответствии с законом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.5.</span><span class="law-text">Запрещается подделывать денежные знаки.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">5.6.</span><span class="law-text">Разрешается владеть, пользоваться и распоряжаться своим имуществом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.7.</span><span class="law-text">Запрещается незаконное присвоение чужого имущества.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.8.</span><span class="law-text">Запрещается давать и получать взятки.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">5.9.</span><span class="law-text">Государство обязано защищать частную собственность.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.10.</span><span class="law-text">Запрещается финансировать незаконную деятельность.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">5.11.</span><span class="law-text">Разрешается открыть предприятие в установленном законом порядке.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.12.</span><span class="law-text">Запрещается уклоняться от обязательных платежей.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">5.13.</span><span class="law-text">Государственные средства должны использоваться по назначению.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.14.</span><span class="law-text">Запрещается растрата бюджетных средств.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">5.15.</span><span class="law-text">Разрешается осуществлять законную торговую деятельность.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">5.16.</span><span class="law-text">Запрещается незаконное повышение цен путём сговора.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">5.17.</span><span class="law-text">Экономическая деятельность должна осуществляться в рамках закона.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
 
         <!-- Раздел 6 -->
         <section id="sec6">
-            <h2>6. Правоохранительная система и суды</h2>
+            <h2>6. Правоохоронна та суди</h2>
             <div class="laws-list">
-                <div class="law-item required"><span class="law-id">6.1.</span><span class="law-text">Правоохранительные органы обязаны защищать права граждан.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">6.2.</span><span class="law-text">Сотрудники правоохранительных органов обязаны соблюдать закон.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.3.</span><span class="law-text">Запрещается сопротивляться законным требованиям сотрудников правоохранительных органов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.4.</span><span class="law-text">Запрещается давать ложные показания.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.5.</span><span class="law-text">Запрещается скрывать преступления.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">6.6.</span><span class="law-text">Разрешается обращаться в правоохранительные органы за защитой.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item required"><span class="law-id">6.7.</span><span class="law-text">Суд обязан рассматривать дела объективно и беспристрастно.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.8.</span><span class="law-text">Запрещается вмешиваться в деятельность суда.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.9.</span><span class="law-text">Запрещается подкупать судей, прокуроров и следователей.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">6.10.</span><span class="law-text">Каждый имеет право на судебную защиту.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.11.</span><span class="law-text">Запрещается уничтожать доказательства.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.12.</span><span class="law-text">Запрещается препятствовать расследованию преступлений.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">6.13.</span><span class="law-text">Правоохранительные органы обязаны обеспечивать безопасность потерпевших и свидетелей.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">6.14.</span><span class="law-text">Решения суда обязательны к исполнению.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">6.15.</span><span class="law-text">Запрещается уклоняться от исполнения вступившего в силу судебного решения.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">6.16.</span><span class="law-text">Лица, нарушившие закон, несут ответственность в установленном порядке.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">6.17.</span><span class="law-text">Правоохранительные органы обязаны действовать в интересах закона и общества.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item required"><span class="law-id">6.1.</span><span class="law-text">Правоохранительные органы обязаны защищать права граждан.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">6.2.</span><span class="law-text">Сотрудники правоохранительных органов обязаны соблюдать закон.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.3.</span><span class="law-text">Запрещается сопротивляться законным требованиям сотрудников правоохранительных органов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.4.</span><span class="law-text">Запрещается давать ложные показания.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.5.</span><span class="law-text">Запрещается скрывать преступления.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">6.6.</span><span class="law-text">Разрешается обращаться в правоохранительные органы за защитой.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item required"><span class="law-id">6.7.</span><span class="law-text">Суд обязан рассматривать дела объективно и беспристрастно.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.8.</span><span class="law-text">Запрещается вмешиваться в деятельность суда.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.9.</span><span class="law-text">Запрещается подкупать судей, прокуроров и следователей.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">6.10.</span><span class="law-text">Каждый имеет право на судебную защиту.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.11.</span><span class="law-text">Запрещается уничтожать доказательства.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.12.</span><span class="law-text">Запрещается препятствовать расследованию преступлений.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">6.13.</span><span class="law-text">Правоохранительные органы обязаны обеспечивать безопасность потерпевших и свидетелей.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">6.14.</span><span class="law-text">Решения суда обязательны к исполнению.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">6.15.</span><span class="law-text">Запрещается уклоняться от исполнения вступившего в силу судебного решения.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">6.16.</span><span class="law-text">Лица, нарушившие закон, несут ответственность в установленном порядке.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">6.17.</span><span class="law-text">Правоохранительные органы обязаны действовать в интересах закона и общества.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
 
         <!-- Раздел 7 -->
         <section id="sec7">
-            <h2>7. Образование, здравоохранение и социальная защита</h2>
+            <h2>7. Соціальна сфера</h2>
             <div class="laws-list">
-                <div class="law-item allowed"><span class="law-id">7.1.</span><span class="law-text">Каждый имеет право на получение образования.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">7.2.</span><span class="law-text">Каждый имеет право на получение медицинской помощи.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">7.3.</span><span class="law-text">Запрещается препятствовать получению образования.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">7.4.</span><span class="law-text">Запрещается дискриминация в образовательных учреждениях.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">7.5.</span><span class="law-text">Граждане обязаны соблюдать правила образовательных учреждений.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">7.6.</span><span class="law-text">Медицинские работники обязаны соблюдать врачебную тайну.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">7.7.</span><span class="law-text">Запрещается подделывать медицинские документы.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">7.8.</span><span class="law-text">Разрешается получать социальную помощь при наличии законных оснований.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">7.9.</span><span class="law-text">Запрещается незаконно получать социальные выплаты.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">7.10.</span><span class="law-text">Государство обязано обеспечивать доступность образования.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">7.11.</span><span class="law-text">Государство обязано обеспечивать доступность медицинской помощи.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">7.12.</span><span class="law-text">Запрещается причинять вред здоровью других лиц.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">7.13.</span><span class="law-text">Разрешается выбирать образовательное учреждение.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item allowed"><span class="law-id">7.14.</span><span class="law-text">Разрешается выбирать медицинское учреждение в соответствии с законом.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">7.15.</span><span class="law-text">Запрещается оставлять лиц, нуждающихся в помощи, в опасности, если закон возлагает обязанность оказать помощь.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">7.16.</span><span class="law-text">Социальная защита предоставляется в соответствии с законодательством.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">7.17.</span><span class="law-text">Все граждане имеют равный доступ к государственным социальным программам.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item allowed"><span class="law-id">7.1.</span><span class="law-text">Каждый имеет право на получение образования.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">7.2.</span><span class="law-text">Каждый имеет право на получение медицинской помощи.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">7.3.</span><span class="law-text">Запрещается препятствовать получению образования.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">7.4.</span><span class="law-text">Запрещается дискриминация в образовательных учреждениях.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">7.5.</span><span class="law-text">Граждане обязаны соблюдать правила образовательных учреждений.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item required"><span class="law-id">7.6.</span><span class="law-text">Медицинские работники обязаны соблюдать врачебную тайну.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">7.7.</span><span class="law-text">Запрещается подделывать медицинские документы.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">7.8.</span><span class="law-text">Разрешается получать социальную помощь при наличии законных оснований.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">7.9.</span><span class="law-text">Запрещается незаконно получать социальные выплаты.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">7.10.</span><span class="law-text">Государство обязано обеспечивать доступность образования.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">7.11.</span><span class="law-text">Государство обязано обеспечивать доступность медицинской помощи.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">7.12.</span><span class="law-text">Запрещается причинять вред здоровью других лиц.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">7.13.</span><span class="law-text">Разрешается выбирать образовательное учреждение.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item allowed"><span class="law-id">7.14.</span><span class="law-text">Разрешается выбирать медицинское учреждение в соответствии с законом.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">7.15.</span><span class="law-text">Запрещается оставлять лиц, нуждающихся в помощи, в опасности, если закон возлагает обязанность оказать помощь.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">7.16.</span><span class="law-text">Социальная защита предоставляется в соответствии с законодательством.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">7.17.</span><span class="law-text">Все граждане имеют равный доступ к государственным социальным программам.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
 
         <!-- Раздел 8 -->
         <section id="sec8">
-            <h2>8. Охрана окружающей среды и природных ресурсов</h2>
+            <h2>8. Охорона довкілля</h2>
             <div class="laws-list">
-                <div class="law-item prohibited"><span class="law-id">8.1.</span><span class="law-text">Запрещается загрязнять окружающую среду.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.2.</span><span class="law-text">Запрещается незаконная вырубка лесов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.3.</span><span class="law-text">Запрещается загрязнять водоёмы.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.4.</span><span class="law-text">Запрещается незаконная охота.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.5.</span><span class="law-text">Запрещается незаконная добыча природных ресурсов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">8.6.</span><span class="law-text">Граждане обязаны бережно относиться к природе.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item allowed"><span class="law-id">8.7.</span><span class="law-text">Разрешается пользоваться природными ресурсами в пределах закона.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.8.</span><span class="law-text">Запрещается уничтожать редкие виды животных и растений.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.9.</span><span class="law-text">Запрещается разводить костры в запрещённых местах.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">8.10.</span><span class="law-text">Государство обязано охранять природные территории.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.11.</span><span class="law-text">Запрещается выбрасывать мусор в непредназначенных местах.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">8.12.</span><span class="law-text">Разрешается участвовать в экологических мероприятиях.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.13.</span><span class="law-text">Запрещается загрязнять атмосферный воздух.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.14.</span><span class="law-text">Запрещается повреждать природные памятники.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">8.15.</span><span class="law-text">Граждане обязаны соблюдать экологические нормы.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">8.16.</span><span class="law-text">Запрещается уничтожать зелёные насаждения без разрешения, если оно требуется законом.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">8.17.</span><span class="law-text">Нарушение экологического законодательства влечёт ответственность.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.1.</span><span class="law-text">Запрещается загрязнять окружающую среду.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.2.</span><span class="law-text">Запрещается незаконная вырубка лесов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.3.</span><span class="law-text">Запрещается загрязнять водоёмы.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.4.</span><span class="law-text">Запрещается незаконная охота.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.5.</span><span class="law-text">Запрещается незаконная добыча природных ресурсов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">8.6.</span><span class="law-text">Граждане обязаны бережно относиться к природе.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item allowed"><span class="law-id">8.7.</span><span class="law-text">Разрешается пользоваться природными ресурсами в пределах закона.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.8.</span><span class="law-text">Запрещается уничтожать редкие виды животных и растений.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.9.</span><span class="law-text">Запрещается разводить костры в запрещённых местах.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">8.10.</span><span class="law-text">Государство обязано охранять природные территории.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.11.</span><span class="law-text">Запрещается выбрасывать мусор в непредназначенных местах.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">8.12.</span><span class="law-text">Разрешается участвовать в экологических мероприятиях.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.13.</span><span class="law-text">Запрещается загрязнять атмосферный воздух.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.14.</span><span class="law-text">Запрещается повреждать природные памятники.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">8.15.</span><span class="law-text">Граждане обязаны соблюдать экологические нормы.</span><span class="law-tag">Обязан</span></div>
+                <div class="law-item prohibited"><span class="law-id">8.16.</span><span class="law-text">Запрещается уничтожать зелёные насаждения без разрешения, если оно требуется законом.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">8.17.</span><span class="law-text">Нарушение экологического законодательства влечёт ответственность.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
 
         <!-- Раздел 9 -->
         <section id="sec9">
-            <h2>9. Ответственность за нарушение законов</h2>
+            <h2>9. Відповідьність</h2>
             <div class="laws-list">
-                <div class="law-item required"><span class="law-id">9.1.</span><span class="law-text">Каждый нарушитель закона несёт ответственность.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">9.2.</span><span class="law-text">Запрещается уклоняться от наказания.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">9.3.</span><span class="law-text">За преступления применяются меры наказания, предусмотренные законом.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.4.</span><span class="law-text">За административные правонарушения применяются административные взыскания.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">9.5.</span><span class="law-text">Запрещается повторное совершение преступлений.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">9.6.</span><span class="law-text">Суд определяет наказание в соответствии с законом.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.7.</span><span class="law-text">Смягчающие обстоятельства учитываются при назначении наказания.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.8.</span><span class="law-text">Отягчающие обстоятельства учитываются при назначении наказания.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">9.9.</span><span class="law-text">Запрещается препятствовать исполнению наказания.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">9.10.</span><span class="law-text">Возмещение причинённого ущерба осуществляется в установленном порядке.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">9.11.</span><span class="law-text">Запрещается скрываться от органов правосудия.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item prohibited"><span class="law-id">9.12.</span><span class="law-text">Запрещается укрывать преступников.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">9.13.</span><span class="law-text">Ложный донос влечёт ответственность.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.14.</span><span class="law-text">Заведомо ложные показания влекут ответственность.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.15.</span><span class="law-text">Повторное нарушение закона может повлечь более строгое наказание.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.16.</span><span class="law-text">Ответственность наступает только в случаях, предусмотренных законом.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">9.17.</span><span class="law-text">Никто не освобождается от ответственности иначе как на основании закона.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item required"><span class="law-id">9.1.</span><span class="law-text">Каждый нарушитель закона несёт ответственность.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">9.2.</span><span class="law-text">Запрещается уклоняться от наказания.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">9.3.</span><span class="law-text">За преступления применяются меры наказания, предусмотренные законом.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.4.</span><span class="law-text">За административные правонарушения применяются административные взыскания.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">9.5.</span><span class="law-text">Запрещается повторное совершение преступлений.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">9.6.</span><span class="law-text">Суд определяет наказание в соответствии с законом.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.7.</span><span class="law-text">Смягчающие обстоятельства учитываются при назначении наказания.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.8.</span><span class="law-text">Отягчающие обстоятельства учитываются при назначении наказания.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">9.9.</span><span class="law-text">Запрещается препятствовать исполнению наказания.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">9.10.</span><span class="law-text">Возмещение причинённого ущерба осуществляется в установленном порядке.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">9.11.</span><span class="law-text">Запрещается скрываться от органов правосудия.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item prohibited"><span class="law-id">9.12.</span><span class="law-text">Запрещается укрывать преступников.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">9.13.</span><span class="law-text">Ложный донос влечёт ответственность.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.14.</span><span class="law-text">Заведомо ложные показания влекут ответственность.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.15.</span><span class="law-text">Повторное нарушение закона может повлечь более строгое наказание.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.16.</span><span class="law-text">Ответственность наступает только в случаях, предусмотренных законом.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">9.17.</span><span class="law-text">Никто не освобождается от ответственности иначе как на основании закона.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
 
         <!-- Раздел 10 -->
         <section id="sec10">
-            <h2>10. Заключительные и переходные положения</h2>
+            <h2>10. Прикінцеві положення</h2>
             <div class="laws-list">
-                <div class="law-item required"><span class="law-id">10.1.</span><span class="law-text">Настоящий свод законов обязателен для исполнения всеми гражданами.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.2.</span><span class="law-text">Незнание закона не освобождает от ответственности.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.3.</span><span class="law-text">All изменения в настоящий свод законов принимаются в установленном порядке.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.4.</span><span class="law-text">Государственные органы обязаны обеспечивать исполнение настоящего свода законов.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">10.5.</span><span class="law-text">Запрещается принимать решения, противоречащие настоящему своду законов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item allowed"><span class="law-id">10.6.</span><span class="law-text">Каждый имеет право ознакомиться с действующим законодательством.</span><span class="law-tag">Дозволено</span></div>
-                <div class="law-item required"><span class="law-id">10.7.</span><span class="law-text">Настоящий свод законов действует на всей территории государства.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.8.</span><span class="law-text">Все ранее принятые акты, противоречащие настоящему своду, подлежат изменению или отмене.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.9.</span><span class="law-text">Государство гарантирует защиту прав и свобод граждан.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.10.</span><span class="law-text">Настоящий свод законов вступает в силу после официального опубликования.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.11.</span><span class="law-text">Закон применяется одинаково ко всем лицам.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item prohibited"><span class="law-id">10.12.</span><span class="law-text">Запрещается препятствовать исполнению настоящего свода законов.</span><span class="law-tag">Заборонено</span></div>
-                <div class="law-item required"><span class="law-id">10.13.</span><span class="law-text">Споры, связанные с применением закона, разрешаются в судебном порядке.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.14.</span><span class="law-text">Государственные органы обязаны контролировать исполнение законодательства.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.15.</span><span class="law-text">Граждане обязаны соблюдать настоящий свод законов.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.16.</span><span class="law-text">Нарушение настоящего свода законов влечёт ответственность в соответствии с законодательством.</span><span class="law-tag">Обов'язок</span></div>
-                <div class="law-item required"><span class="law-id">10.17.</span><span class="law-text">Настоящий свод законов действует до принятия нового законодательства или внесения изменений в установленном порядке.</span><span class="law-tag">Обов'язок</span></div>
+                <div class="law-item required"><span class="law-id">10.1.</span><span class="law-text">Настоящий свод законов обязателен для исполнения всеми гражданами.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.2.</span><span class="law-text">Незнание закона не освобождает от ответственности.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.3.</span><span class="law-text">Все изменения в настоящий свод законов принимаются в установленном порядке.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.4.</span><span class="law-text">Государственные органы обязаны обеспечивать исполнение настоящего свода законов.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">10.5.</span><span class="law-text">Запрещается принимать решения, противоречащие настоящему своду законов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item allowed"><span class="law-id">10.6.</span><span class="law-text">Каждый имеет право ознакомиться с действующим законодательством.</span><span class="law-tag">Разрешено</span></div>
+                <div class="law-item required"><span class="law-id">10.7.</span><span class="law-text">Настоящий свод законов действует на всей территории государства.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.8.</span><span class="law-text">Все ранее принятые акты, противоречащие настоящему своду, подлежат изменению или отмене.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.9.</span><span class="law-text">Государство гарантирует защиту прав и свобод граждан.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.10.</span><span class="law-text">Настоящий свод законов вступает в силу после официального опубликования.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.11.</span><span class="law-text">Закон применяется одинаково ко всем лицам.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item prohibited"><span class="law-id">10.12.</span><span class="law-text">Запрещается препятствовать исполнению настоящего свода законов.</span><span class="law-tag">Запрещено</span></div>
+                <div class="law-item required"><span class="law-id">10.13.</span><span class="law-text">Споры, связанные с применением закона, разрешаются в судебном порядке.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.14.</span><span class="law-text">Государственные органы обязаны контролировать исполнение законодательства.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.15.</span><span class="law-text">Граждане обязаны соблюдать настоящий свод законов.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.16.</span><span class="law-text">Нарушение настоящего свода законов влечёт ответственность в соответствии с законодательством.</span><span class="law-tag">Обязанность</span></div>
+                <div class="law-item required"><span class="law-id">10.17.</span><span class="law-text">Настоящий свод законов действует до принятия нового законодательства или внесения изменений в установленном порядке.</span><span class="law-tag">Обязанность</span></div>
             </div>
         </section>
     </div>
 
-    <!-- Скрипт подсветки активных разделов при скролле -->
+    <!-- Скрипт активных разделов -->
     <script>
         const sections = document.querySelectorAll("section");
         const navLinks = document.querySelectorAll(".nav-links a");
